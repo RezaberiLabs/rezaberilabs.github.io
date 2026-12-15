@@ -1,0 +1,44 @@
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url(fonts/bricolagegrotesque.woff2) format('woff2');
+  font-weight: 500 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url(fonts/jetbrainsmono.woff2) format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+:root {
+  --display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+  --ink: #12161f;
+  --mint: #38e3b8;
+}
+* { box-sizing: border-box }
+body { margin: 0; font: 1rem/1.55 system-ui, sans-serif }
+a { color: inherit; text-underline-offset: .25em }
+button { cursor: pointer; font: inherit; color: inherit }
+:focus-visible { outline: 3px solid white; outline-offset: 2px; box-shadow: 0 0 0 7px #1451ac }
+[hidden] { display: none !important }
+.wrap { width: min(87%, 1120px); margin: auto }
+.word { font: 800 1.4rem var(--display); letter-spacing: -.02em; text-decoration: none }
+.word span { font-weight: 500 }
+h1,h2,h3,p { margin: 0 }
+h1,h2,h3 { font-family: var(--display); line-height: 1.02; letter-spacing: -.015em; font-variation-settings: "opsz" 28; font-weight: 800 }
+.label { font: 500 .78rem/1.6 var(--mono); text-transform: uppercase; letter-spacing: .09em }
+.pill {
+  display: inline-flex; justify-content: center; align-items: center; gap: 16px;
+  min-height: 52px; padding: 12px 24px; border-radius: 32px; text-decoration: none;
+  font: 750 1.05rem var(--display);
+}
+.phone {
+  display: block; width: min(81%, 295px); aspect-ratio: 1206/2622;
+  border-radius: 14% / 6.45%; background: #15151a; color: white;
+  box-shadow: 0 0 0 6px #101115, 0 0 0 8px #73777f, 0 0 0 9px #15151a, 0 24px 44px #08051145;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pill { transition: transform .2s }
+  .pill:hover, a:hover .pill { transform: translateY(-3px) }
+}

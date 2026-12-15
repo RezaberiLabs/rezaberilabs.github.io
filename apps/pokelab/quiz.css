@@ -1,0 +1,55 @@
+  .quiz[open] { position: fixed; inset: 0; z-index: 100; color: #eef1f4; display: flex; flex-direction: column; align-items: center; justify-content: safe center; padding: 20px;
+          background: #0d1117 radial-gradient(60% 50% at 50% 45%, rgba(26,95,180,.25), transparent 70%);
+          font-family: ui-monospace, "SF Mono", Menlo, monospace; }
+  .quiz::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+                  background: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px) 0 0 / 28px 28px, linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px) 0 0 / 28px 28px; }
+  .quiz[hidden] { display: none; }
+  .quiz > * { position: relative; }
+  .quiz-hud { width: min(560px,100%); align-items: center; margin-bottom: 0; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+              font-size: 12px; letter-spacing: .08em; color: #c3ccda; }
+  .quiz-hud b { color: #6ee07a; font-weight: 700; }
+  .quiz-hud button { border: 1px solid; border-radius: 8px; padding: 10px; background: none; min-height: 44px; cursor: pointer; color: #c3ccda; } .quiz-hud button:hover { color: #fff; }
+  .quiz-board, .quiz-over { width: min(560px, 100%); text-align: center; }
+  .quiz-ask { margin: 0 0 18px; color: #c3ccda; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+  .quiz-match { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 26px; }
+  .qt { min-width: 140px; padding: 16px 18px; border-radius: 14px; font: 800 22px/1 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: .04em;
+        text-transform: uppercase; color: #fff; box-shadow: inset 0 -3px 0 rgba(0,0,0,.2); }
+  .quiz-vs { color: #c3ccda; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
+  .quiz-timer { height: 6px; border-radius: 3px; background: rgba(255,255,255,.1); overflow: hidden; margin: 0 auto 22px; width: 100%; }
+  .quiz-timer i { display: block; height: 100%; width: 100%; background: #ffd166; transform-origin: left; }
+  .quiz-answers { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .quiz-answers button, .quiz-again { display: flex; align-items: center; gap: 10px; justify-content: flex-start; padding: 14px; border-radius: 14px; cursor: pointer;
+          border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.05); color: #eef1f4; font: 600 15px/1.2 -apple-system, BlinkMacSystemFont, sans-serif;
+          transition: background .15s, border-color .15s, transform .1s; }
+  .quiz-answers button:hover { background: rgba(255,255,255,.1); }
+  .quiz-answers button small { margin-left: auto; color: #c3ccda; font: 600 13px ui-monospace, Menlo, monospace; }
+  .quiz-answers button.right { background: rgba(110,224,122,.22); border-color: #6ee07a; }
+  .quiz-answers button.wrong { background: rgba(255,107,107,.22); border-color: #ff6b6b; }
+  .quiz-note { color: #c3ccda; font-size: 13px; margin: 18px 0 0; min-height: 1.2em; }
+  .quiz-big { font: 800 44px/1.1 -apple-system, BlinkMacSystemFont, sans-serif; margin: 0 0 8px; letter-spacing: -.02em; }
+  .quiz-again { justify-content: center; margin: 26px auto 0; }
+body:has(dialog[open]) { overflow: hidden }
+dialog { max-width: 100%; max-height: 100%; width: 100%; height: 100%; border: none; margin: 0 }
+.options label { display: flex; align-items: center; min-height: 44px; gap: 6px }
+.options input { width: 21px; height: 21px }
+.qt { background: #253347 }
+kbd { padding: 2px 6px; border-radius: 5px; background: #ffffff24; font: 500 .85rem var(--mono) }
+@media(max-width: 550px) {
+  .quiz-answers { grid-template-columns: 1fr }
+  .quiz-match { gap: 8px; margin-bottom: 14px }
+  .qt { min-width: 0; padding: 10px; font-size: 1rem }
+  .quiz-hud { gap: 6px; margin-bottom: 0 }
+  .quiz-answers button { padding: 10px }
+}
+@media(prefers-reduced-motion: reduce) {
+  .quiz-answers button { transition: none }
+  .quiz-timer i { transform: none !important }
+}
+
+.options { display: flex; gap: 14px; flex-wrap: wrap; font-size: .82rem; margin-bottom: 12px }
+@media(max-width: 370px) {
+  .options { font-size: .72rem; gap: 8px }
+  .quiz[open] { padding: 12px }
+  .quiz-ask { margin-bottom: 8px }
+  .quiz-hud { font-size: .66rem }
+}

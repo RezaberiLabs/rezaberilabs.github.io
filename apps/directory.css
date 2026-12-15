@@ -1,0 +1,48 @@
+body { background: var(--ink); color: #f2f4f7 }
+header,footer {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+  padding: 20px 0; font: 500 .85rem var(--mono); color: #b8c4d8;
+}
+header { border-bottom: 1px solid #333948; color: white }
+header a, footer a { padding-block: 10px; text-decoration: none }
+header a:hover, footer a:hover, h1 span { color: var(--mint) }
+h1 { font-size: clamp(3.25rem, 7vw, 5.6rem); margin: .55em 0 .4em }
+ul { display: grid; gap: 36px; margin: 0 0 24px; padding: 0; list-style: none }
+.product {
+  display: grid; grid-template-columns: 46% 54%; overflow: hidden; isolation: isolate;
+  position: relative; background: #1a202d; border-radius: 32px; border: 1px solid #374052;
+  text-decoration: none;
+}
+.product:hover { border-color: var(--mint) }
+.description { padding: clamp(36px,5vw,72px) 0 clamp(36px,5vw,72px) 12% }
+.description img { display: block; border-radius: 23% }
+h2 { font-size: clamp(3rem,5vw,4.75rem); margin: 26px 0 15px }
+p { color: #c6cede; font-size: clamp(1rem,1.4vw,1.17rem); max-width: 36ch }
+.label { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 24px 0 32px }
+.label span { color: var(--mint); border-left: 1px solid #687387; padding-left: 16px }
+.pill { color: #101923; background: var(--mint) }
+.pill span { font: 1.5rem/1 system-ui }
+.showcase { position: relative; z-index: -1 }
+.showcase::before {
+  content: ""; position: absolute; inset: -40% -60% -40% -25%; z-index: -1;
+  background: repeating-radial-gradient(circle, #ffbabe38 0 1px, transparent 2px 48px),
+              radial-gradient(circle, #ff5248 0%, #c72132 39%, transparent 65%);
+  mask-image: radial-gradient(circle, black 40%, transparent 68%);
+}
+.phone { position: absolute; width: 40%; top: 14%; left: 7% }
+.phone + .phone { left: 54%; top: 28% }
+@media(max-width: 850px) {
+  .product { grid-template-columns: 1fr }
+  .description { padding: 32px 8% 0 }
+  .showcase { aspect-ratio: 1.36; width: min(100%,550px); margin: 0 auto }
+  .showcase::before { inset: -18% -40% -85%; background-position: center }
+  .phone { width: 37%; left: 8%; top: 15% }
+  .phone + .phone { left: 55%; top: 26% }
+}
+@media(max-width: 500px) {
+  .description img { width: 56px; height: 56px }
+  .label { gap: 9px; font-size: .7rem }
+  .label span { padding-left: 9px }
+  .pill { padding-inline: 16px; font-size: 1rem }
+  footer { font-size: .75rem; gap: 6px }
+}
