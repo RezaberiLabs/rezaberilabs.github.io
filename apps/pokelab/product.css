@@ -45,10 +45,10 @@ h1 { font-size: clamp(4rem,8.6vw,7.7rem); line-height: .91; letter-spacing: -.01
 .actions .pill { border: 1px solid #fffc }
 .primary { background: white; color: #a51220 }
 .stage,.player { display: grid; justify-items: center; gap: 24px }
-.stage .phone { width: min(76%,clamp(240px,30vh,320px)) }
+.stage .phone { width: min(86%,clamp(268px,33.5vh,358px)) }
 #toggle { font: 650 .94rem var(--display) }
 .feature { padding-block: 88px; border-bottom: 1px solid #ccd3df }
-.feature .phone { justify-self: center; width: min(80%,268px) }
+.feature .phone { justify-self: center; width: min(94%,300px) }
 .feature:nth-child(odd) .phone { order: -1 }
 .feature .label { color: #aa1520 }
 h2 { font-size: clamp(2.55rem,4.8vw,4.5rem); margin: 20px 0 26px; text-wrap: balance }
@@ -59,7 +59,7 @@ h2 { font-size: clamp(2.55rem,4.8vw,4.5rem); margin: 20px 0 26px; text-wrap: bal
 .story { align-items: start; margin-top: 56px; gap: 0; grid-template-columns: 45% 55% }
 .player { position: sticky; top: 6vh; gap: 14px }
 .player a { padding: 10px; font-size: .9rem }
-#storyVideo { width: min(90%,320px,35vh); aspect-ratio: 588/1280; border-radius: 18px; background: #080c12 }
+.player .phone { width: min(96%,358px,37vh) }
 ol { list-style: none; margin: 0; padding: 0 }
 li { border-top: 1px solid #495060; padding: 24px 0; scroll-margin-top: 20px }
 h3 { font-size: clamp(1.55rem,2.3vw,2rem); letter-spacing: -.025em }
@@ -94,7 +94,7 @@ footer p { margin-top: 24px; font-size: .86rem; color: #454f60 }
   .feature { padding-block: 60px }
   nav { padding: 12px 0 }
   .brand { font-size: 1.35rem; gap: 12px }
-  .stage .phone { width: min(82%,268px) }
+  .stage .phone { width: min(94%,300px) }
 }
 @media(max-width: 650px) {
   nav { justify-content: space-between; gap: 4px 10px; font-size: .95rem }
@@ -106,7 +106,7 @@ footer p { margin-top: 24px; font-size: .86rem; color: #454f60 }
   .story { display: block; margin-top: 24px }
   .player { top: 0; background: var(--ink); padding-block: 12px; gap: 4px; z-index: 1 }
   .player a { font-size: .8rem; padding: 4px }
-  #storyVideo { width: min(21vh,216px) }
+  .player .phone { width: min(23vh,242px) }
   li { scroll-margin-top: 55vh }
   #battle,#get { padding-block: 54px }
   footer .word { width: 100% }
@@ -117,7 +117,7 @@ footer p { margin-top: 24px; font-size: .86rem; color: #454f60 }
 }
 @media(max-height: 600px) {
   .player { position: static }
-  #storyVideo { width: min(95%,240px) }
+  .player .phone { width: min(95%,268px) }
 }
 /* Keep focused chapters below the video on narrow screens. */
 @media(max-width: 650px) and (min-height: 601px) {

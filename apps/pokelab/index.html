@@ -45,8 +45,10 @@
           </div>
         </div>
         <div class="stage">
-          <img class="phone" src="media/team.webp" fetchpriority="high" alt="A legal six-member team in Regulation M-C. Three members share a weakness to Fighting.">
-          <video class="phone" hidden muted loop playsinline preload="none" poster="media/battle-poster.jpg" aria-label="Looping preview of the offline demo battle" src="media/battle.mp4"></video>
+          <div class="phone">
+            <img src="media/team.webp" fetchpriority="high" alt="A legal six-member team in Regulation M-C. Three members share a weakness to Fighting.">
+            <video hidden muted loop playsinline preload="none" poster="media/battle-poster.jpg" aria-label="Looping preview of the offline demo battle" src="media/battle.mp4"></video>
+          </div>
           <button id="toggle" hidden>Play battle preview</button>
         </div>
       </div>
@@ -60,7 +62,9 @@
         <p>Choose a regulation and browse its Pokémon. Narrow the list by type, search by name or filter to the picks already on your team.</p>
         <p>Blue checks mark your teammates, including Incineroar and Kingambit in this example.</p>
       </div>
-      <img class="phone" loading="lazy" src="media/dex.webp" alt="The Dex grid with type labels and blue checkmarks for Incineroar, Kingambit and Garchomp.">
+      <div class="phone">
+        <img loading="lazy" src="media/dex.webp" alt="The Dex grid with type labels and blue checkmarks for Incineroar, Kingambit and Garchomp.">
+      </div>
     </section>
     <section class="feature wrap">
       <div>
@@ -69,7 +73,9 @@
         <p>Compare base stats, abilities and resistances before adding a Pokémon or swapping out a teammate. Tune moves, items and Stat Points in the set editor.</p>
         <p>Import and export teams as Showdown text. When tournament teams are available for your format, you can also start from a Limitless result.</p>
       </div>
-      <img class="phone" loading="lazy" src="media/entry.webp" alt="Charizard’s stats, Fire and Flying types, and an option to replace a team member.">
+      <div class="phone">
+        <img loading="lazy" src="media/entry.webp" alt="Charizard’s stats, Fire and Flying types, and an option to replace a team member.">
+      </div>
     </section>
     <section class="feature wrap">
       <div>
@@ -78,7 +84,9 @@
         <p>Matchups compares the six Pokémon in Team 1 with 11 sample opponents. A rival Garchomp threatens four teammates, but your own Garchomp can hit back.</p>
         <p>Change the terrain and compare damage ranges with Smogon’s calculator. Poke Lab checks legality with Showdown’s rules engine.</p>
       </div>
-      <img class="phone" loading="lazy" src="media/matchups.webp" alt="Against 11 sample opponents, Team 1 covers six by type. The list includes Garchomp, Incineroar, Archaludon, Basculegion and Whimsicott.">
+      <div class="phone">
+        <img loading="lazy" src="media/matchups.webp" alt="Against 11 sample opponents, Team 1 covers six by type. The list includes Garchomp, Incineroar, Archaludon, Basculegion and Whimsicott.">
+      </div>
     </section>
     <section id="battle">
       <div class="wrap">
@@ -87,9 +95,11 @@
         <p>Watch an offline demo of Poke Lab’s Pokémon Showdown battle view. This battle uses different teams from the Team 1 example.</p>
         <div class="story">
           <div class="player">
-            <video id="storyVideo" controls muted playsinline preload="none" poster="media/battle-poster.jpg" aria-label="Silent demo battle. The six chapters describe the action." aria-describedby="chapters">
-              <source src="media/battle.mp4" type="video/mp4">
-            </video>
+            <div class="phone">
+              <video id="storyVideo" controls muted playsinline preload="none" poster="media/battle-poster.jpg" aria-label="Silent demo battle. The six chapters describe the action." aria-describedby="chapters">
+                <source src="media/battle.mp4" type="video/mp4">
+              </video>
+            </div>
             <a href="media/battle.mp4">Open demo video (MP4)</a>
           </div>
           <ol id="chapters">

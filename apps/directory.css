@@ -22,22 +22,20 @@ p { color: #c6cede; font-size: clamp(1rem,1.4vw,1.17rem); max-width: 36ch }
 .label span { color: var(--mint); border-left: 1px solid #687387; padding-left: 16px }
 .pill { color: #101923; background: var(--mint) }
 .pill span { font: 1.5rem/1 system-ui }
-.showcase { position: relative; z-index: -1 }
+.showcase { position: relative; z-index: -1; display: flex; align-items: center; justify-content: center; gap: 3%; padding-block: 30px }
 .showcase::before {
   content: ""; position: absolute; inset: -40% -60% -40% -25%; z-index: -1;
   background: repeating-radial-gradient(circle, #ffbabe38 0 1px, transparent 2px 48px),
               radial-gradient(circle, #ff5248 0%, #c72132 39%, transparent 65%);
   mask-image: radial-gradient(circle, black 40%, transparent 68%);
 }
-.phone { position: absolute; width: 40%; top: 14%; left: 7% }
-.phone + .phone { left: 54%; top: 28% }
+.phone { width: 40% }
 @media(max-width: 850px) {
   .product { grid-template-columns: 1fr }
   .description { padding: 32px 8% 0 }
-  .showcase { aspect-ratio: 1.36; width: min(100%,550px); margin: 0 auto }
+  .showcase { width: min(100%,550px); margin: 0 auto }
   .showcase::before { inset: -18% -40% -85%; background-position: center }
-  .phone { width: 37%; left: 8%; top: 15% }
-  .phone + .phone { left: 55%; top: 26% }
+  .phone { width: 43% }
 }
 @media(max-width: 500px) {
   .description img { width: 56px; height: 56px }
