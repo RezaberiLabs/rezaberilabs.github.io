@@ -70,6 +70,7 @@ li p { color: #c9d1e0; margin-top: 10px; max-width: 52ch }
 li.active { border-top: 1px solid #ff9b99 }
 li.active h3 { color: #ffaaa9 }
 #get { padding: 84px 0 }
+#get .app-icon { display: block; border-radius: 23%; margin-bottom: 24px; box-shadow: 0 0 0 1px #fff4, 0 8px 18px #55041040 }
 #get a { margin-right: 24px; text-decoration: underline }
 footer { padding: 38px 0 }
 footer p { margin-top: 24px; font-size: .86rem; color: #454f60 }
