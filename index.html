@@ -94,7 +94,7 @@ a{color:inherit}
 
   var W, H, dpr, size, gap, pitch, cols, rows, ox, oy, Roc, Ror, litC, litR, kind, kidx, heat, c0, c1, r0, r1;
   var ripples = [], start = performance.now(), last = start, nextAmbient = 1.8, lastPt = null;
-  var lcd = 0, lcdTarget = 0, rVis = 1, rVisTarget = 1;
+  var lcd = 0, lcdTarget = 0, logoOpacity = 1;
   var mode = 'ambient', snake = [], dir = { x: 1, y: 0 }, queue = [], acc = 0, step = GAME_STEP;
   var seek = null, seekUntil = 0, nextSeek = 9, litGoneUntil = 0, litBackAt = -10;
   var food = null, score = 0, best = 0, dieAt = 0, hudTimer = null;
@@ -297,7 +297,7 @@ a{color:inherit}
     if (mode === 'game') { if (queue.length < 3) queue.push(d); return; }
     if (!snake.length) resetSnake();
     if (!snake.length) return;
-    mode = 'game'; rVisTarget = 0; score = 0; step = GAME_STEP; acc = 0; queue = []; seek = null;
+    mode = 'game'; score = 0; step = GAME_STEP; acc = 0; queue = []; seek = null;
     if (!(d.x === -moved.x && d.y === -moved.y)) dir = d;
     spawnFood();
     showHud();
@@ -309,7 +309,7 @@ a{color:inherit}
     showHud(true);
   }
   function endGame(immediate) {
-    mode = 'ambient'; lcdTarget = 0; rVisTarget = 1; food = null; queue = []; acc = 0;
+    mode = 'ambient'; lcdTarget = 0; food = null; queue = []; acc = 0;
     resetSnake();
     if (immediate) { clearTimeout(hudTimer); hud.hidden = true; hint.hidden = false; }
     else { hudTimer = setTimeout(function () { hud.hidden = true; hint.hidden = false; }, 1600); }
@@ -381,8 +381,10 @@ a{color:inherit}
     last = nowMs;
     lcd += (lcdTarget - lcd) * Math.min(1, dt * 5);
     if (Math.abs(lcd - lcdTarget) < 0.002) lcd = lcdTarget;
-    rVis += (rVisTarget - rVis) * Math.min(1, dt * (rVisTarget > rVis ? 4 : 7));
-    if (Math.abs(rVis - rVisTarget) < 0.002) rVis = rVisTarget;
+    // Keep the R behind the playable cells. Dim immediately so food stays visible.
+    if (mode !== 'ambient') logoOpacity = 0.20;
+    else if (reduce || logoOpacity > 0.998) logoOpacity = 1;
+    else logoOpacity += (1 - logoOpacity) * Math.min(1, dt * 4);
 
     if (!reduce && mode === 'ambient' && t >= nextAmbient) { addRipple(litC, litR, 0.55, t); nextAmbient = t + AMBIENT_EVERY; }
     ripples = ripples.filter(function (rp) { return t - rp.t < RIPPLE_LIFE; });
@@ -412,11 +414,11 @@ a{color:inherit}
       var inner = Math.max(0, rr - band), outer = rr + band;
       rps.push({ c: rp0.c, r: rp0.r, rr: rr, k: rp0.amp * (1 - age / RIPPLE_LIFE) * 0.75, in2: inner * inner, out2: outer * outer });
     }
-    var decay = dt / HOVER_FADE, skipR = rVis >= 0.999, nr = rps.length;
+    var decay = dt / HOVER_FADE, nr = rps.length;
     for (var r = 0; r < rows; r++) {
       for (var c = 0; c < cols; c++) {
         var i = r * cols + c;
-        if (skipR && kind[i] !== 0) continue;
+        if (kind[i] !== 0) continue;
         var v = heat[i];
         if (v > 0) { v = Math.max(0, v - decay); heat[i] = v; }
         var w = 0;
@@ -434,24 +436,24 @@ a{color:inherit}
     }
     var round = 1, block = RS * pitch - gap, litCol = pick(C.lit), logo = pick(C.logo);
     // second pass: the logo's big pixels always sit on top of the field
-    for (var lr2 = 0; lr2 < 7 && rVis > 0.01; lr2++) {
+    for (var lr2 = 0; lr2 < 7; lr2++) {
       for (var lc2 = 0; lc2 < 5; lc2++) {
         if (R[lr2][lc2] === '.') continue;
         var r = Ror + lr2 * RS, c = Roc + lc2 * RS, i = r * cols + c, x = ox + c * pitch, y = oy + r * pitch;
         {
-          var p = reduce ? 1 : Math.min(1, Math.max(0, (t - 0.25 - kidx[i] * 0.055) / 0.45));
+          var p = reduce || mode !== 'ambient' ? 1 : Math.min(1, Math.max(0, (t - 0.25 - kidx[i] * 0.055) / 0.45));
           if (p <= 0) continue;
-          var s = (reduce ? 1 : easeOutBack(p)) * (rVisTarget > 0 ? easeOutBack(rVis) : rVis);
+          var s = reduce ? 1 : easeOutBack(p);
           if (kind[i] === 2) {
-            if (t < litGoneUntil) continue;
-            if (t - litBackAt < 0.45) s *= easeOutBack(Math.max(0.01, (t - litBackAt) / 0.45));
+            if (mode === 'ambient' && t < litGoneUntil) continue;
+            if (mode === 'ambient' && t - litBackAt < 0.45) s *= easeOutBack(Math.max(0.01, (t - litBackAt) / 0.45));
             if (!reduce && mode === 'ambient' && t > 2 && Math.floor((t - 2) / 0.55) % 2 === 1) continue;
             ctx.fillStyle = rgb(litCol);
           } else {
             ctx.fillStyle = rgb(logo);
           }
           var sz = block * s, off = (block - sz) / 2;
-          ctx.globalAlpha = Math.min(1, p * 2) * Math.min(1, rVis * 1.5);
+          ctx.globalAlpha = Math.min(1, p * 2) * logoOpacity;
           rrect(x + off, y + off, sz, sz, block * 0.2 * round * s);
           ctx.globalAlpha = 1;
         }
@@ -470,7 +472,7 @@ a{color:inherit}
   }
 
   // ---------- input ----------
-  function light(x, y) { var i = cellAt(x, y); if (i >= 0 && (kind[i] === 0 || mode === 'game')) heat[i] = 1; }
+  function light(x, y) { var i = cellAt(x, y); if (i >= 0 && kind[i] === 0) heat[i] = 1; }
   function trail(x, y) {
     if (lastPt && Math.hypot(x - lastPt.x, y - lastPt.y) < pitch * 8) {
       var dx = x - lastPt.x, dy = y - lastPt.y, steps = Math.min(40, Math.ceil(Math.hypot(dx, dy) / (pitch * 0.4)));
