@@ -19,11 +19,13 @@
 <link rel="apple-touch-icon" href="https://rezaberi.com/apps/akiyahub/media/icon.png">
 <link rel="icon" type="image/png" href="https://rezaberi.com/apps/akiyahub/media/icon.png">
 <link rel="stylesheet" href="../base.css">
-<link rel="stylesheet" href="product.css">
-<script src="product.js" defer></script>
+<link rel="stylesheet" href="product.css?v=2">
+<script src="product.js?v=2" defer></script>
 </head>
 <body>
-<main class="wrap">
+<main>
+<div class="hero">
+<div class="wrap">
   <header>
     <img src="media/logo.png" alt="AkiyaHub" width="160">
     <span class="label">iPhone concept</span>
@@ -37,12 +39,49 @@
     <video controls playsinline preload="metadata" poster="media/poster.jpg" aria-label="AkiyaHub for iPhone, a 36-second film" aria-describedby="summary" src="media/reel.mp4"></video>
     <p hidden id="summary">A buyer sets preferences against a Mount Fuji backdrop. A train passes as their Snapshot loads. They browse homes, set a budget, inspect a floor plan and explore Kanagawa on the map. Sharou’s “10°C” accompanies field recordings by Causality Sound.</p>
   </div>
-  <nav aria-label="Film chapters" hidden>
-    <h2 class="label">Film chapters</h2>
-    <button data-time="0"><time>0:00</time>Your first Snapshot</button>
-    <button data-time="12"><time>0:12</time>Homes across Japan</button>
-    <button data-time="21.6"><time>0:22</time>Inside a home</button>
-    <button data-time="26.4"><time>0:26</time>The neighborhood</button>
-  </nav>
+</div>
+</div>
+<div class="features wrap">
+  <section class="feature">
+    <div>
+      <span class="label">01 &nbsp; / &nbsp; Preferences</span>
+      <h2>How would you live in Japan?</h2>
+      <p>A year-round home and a place for summer visits call for different searches. Choose how you’ll use the property, where you’d like to live and what you’d like to spend. Your first Snapshot brings those choices together.</p>
+    </div>
+    <div class="phone">
+      <img decoding="sync" src="media/preferences.webp" alt="Onboarding asks whether the home will be a full-time residence or a second home, with an option for those still deciding.">
+    </div>
+  </section>
+  <section class="feature">
+    <div>
+      <span class="label">02 &nbsp; / &nbsp; Featured homes</span>
+      <h2>Look beyond the listing.</h2>
+      <p>Take a look at a ¥9 million home between Tokyo and the Tsukuba foothills. Open the weekly feature for photos, a closer look at the house and a sense of the area. Tap the heart to save it for later.</p>
+    </div>
+    <div class="phone">
+      <img decoding="sync" src="media/story.webp" alt="The weekly feature shows a four-bedroom detached house in Tsuchiura, Ibaraki, listed for ¥9 million.">
+    </div>
+  </section>
+  <section class="feature">
+    <div>
+      <span class="label">03 &nbsp; / &nbsp; Property details</span>
+      <h2>Picture your day inside.</h2>
+      <p>Where would you work? How far is the kitchen from the entryway? Swipe through the photos and floor plan, when available, to see how the rooms fit together. Keep the address and price in view as you browse.</p>
+    </div>
+    <div class="phone">
+      <img decoding="sync" src="media/layout.webp" alt="A floor plan above the address and ¥16.1 million price of a saved condo in Yokohama.">
+    </div>
+  </section>
+  <section class="feature">
+    <div>
+      <span class="label">04 &nbsp; / &nbsp; Map search</span>
+      <h2>See what’s nearby.</h2>
+      <p>Switch from the list to the map with your filters in place. Pan across Kanagawa to compare prices, then zoom in to see individual homes and the streets around them.</p>
+    </div>
+    <div class="phone">
+      <img decoding="sync" src="media/map.webp" alt="Map of homes near Yokohama with price markers, groups of nearby listings and a button to return to the list.">
+    </div>
+  </section>
+</div>
 </main>
 </body></html>
