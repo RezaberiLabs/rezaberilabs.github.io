@@ -37,10 +37,10 @@ document.querySelector('#again').onclick = () => {
 document.querySelector('#help').onclick = () => document.querySelector('dialog').showModal();
 
 const screenshots = [
-  ['team', 'Team builder', 'Rain Team with suggestions to cover an Electric weakness'],
-  ['set', 'Set editor', 'Moves and stat points for Pelipper'],
-  ['test', 'Team testing', 'The team testing screen'],
-  ['dex', 'Pokédex', 'Garchomp base stats and type matchups'],
+  ['team', 'Team builder', 'A team in progress with suggestions to cover an Ice weakness'],
+  ['set', 'Set editor', 'Moves and stat points for Garchomp'],
+  ['test', 'Matchups', 'Team coverage and individual matchups against common threats'],
+  ['dex', 'Pokédex', 'Pelipper’s stats and the option to add it to the team'],
 ];
 let current = 0;
 const screenImage = document.querySelector('.phone img');
