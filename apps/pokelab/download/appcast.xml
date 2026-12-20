@@ -6,21 +6,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.rezaberilabs.pokelab.mac</sparkle:bundleIdentifier>
         <item>
             <title>0.2</title>
-            <pubDate>Sun, 20 Dec 2026 11:27:47 -0500</pubDate>
-            <sparkle:version>299</sparkle:version>
+            <pubDate>Sun, 20 Dec 2026 12:03:52 -0500</pubDate>
+            <sparkle:version>300</sparkle:version>
             <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Poké Lab can now check for updates on your Mac.</p>
-<ul>
-<li>Choose Check for Updates… from the app menu to look for a new build.</li>
-<li>Turn automatic checks on or off in Settings → General.</li>
-<li>Updates are signed and verified before installation. Your teams stay on this Mac.</li>
-</ul>
+            <description><![CDATA[<p>Poké Lab Mac beta 0.2 (build 300)</p>
+<p>This maintenance release improves how move notes are bundled and updates the defensive matchup grid and stat editor for compatibility. Teams remain stored locally on this Mac.</p>
+<p>After restarting, choose About Poké Lab to confirm that build 300 is installed.</p>
 ]]></description>
-            <enclosure url="https://rezaberi.com/apps/pokelab/download/PokeLab-0.2-299.dmg" length="45307269" type="application/octet-stream" sparkle:edSignature="0hiOiBXvsxZqxAKMMb34ltDFPjudbBheFfV3GzL/T/vvEHV3Uwr8oB1z6K0WQqEB5VOeEXPC4f6dAZbnjOoPCQ=="></enclosure>
+            <enclosure url="https://rezaberi.com/apps/pokelab/download/PokeLab-0.2-300.dmg" length="44463490" type="application/octet-stream" sparkle:edSignature="6rXZ16My0xCL9HKOO+d7Ab3zE+JtTC4NwKeDWYJd6Koe1Pn6NeE3MBh3qryEMBwVTal+Hgr60R3PFtI4lkqBBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MjL2ZoW3s6SFaGolxp3Ku9mrxzbsKn2aEtY5B05wtVi2P2DIxplx3XfWtu0FgHwfYM8n6vSa9B1qVAQYoy/dAA==
-length: 1468
+edSignature: L1fceOuQMrvwmKQkFMV7SDctjkm+/zpLwCFQIOSpJQTJpjjt9ZvsFvUYDH7y9ivO3DVZu9IhmBTKhXDzzHuGAw==
+length: 1477
 -->
