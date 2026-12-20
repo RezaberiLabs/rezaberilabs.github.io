@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join the Poke Lab iOS beta</title>
+  <meta name="description" content="Request a TestFlight invite to try Poke Lab, a Pokémon VGC team builder for iPhone.">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="beta.css">
+  <script defer src="beta.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="icon.svg" alt="" width="42" height="42">Poke Lab</div>
+    <nav>
+      <button id="help">How it works</button>
+      <a href="../support.html">Support ↗</a>
+    </nav>
+  </header>
+  <main>
+    <section aria-labelledby="title">
+      <div class="eyebrow"><span></span> TestFlight beta</div>
+      <h1 id="title">Try Poke Lab<br><em>on iOS.</em></h1>
+      <p>Build Pokémon VGC teams, spot weaknesses, and test matchups on your iPhone. Help shape the app before launch.</p>
+      <form method="post" action="https://yjnytkvkcdbkuesrbnds.supabase.co/functions/v1/beta-signup">
+        <label for="email">Email address</label>
+        <div class="fields">
+          <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" maxlength="254" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" title="Enter an email address like you@example.com">
+          <input hidden name="company" autocomplete="off" tabindex="-1" aria-hidden="true">
+          <button class="primary" disabled><span>Request invite</span> <span aria-hidden="true">→</span></button>
+        </div>
+        <noscript>Please enable JavaScript to request an invite.</noscript>
+        <div role="alert" hidden>We couldn’t save your request. Try again or <a href="mailto:support@rezaberi.com?subject=Poke%20Lab%20iOS%20beta">email support</a>.</div>
+        <small>We’ll only use your email for the Poke Lab beta.</small>
+      </form>
+      <div id="success" role="status" tabindex="-1" hidden>
+        <strong>You’re on the list!</strong>
+        <p>Watch your inbox for a TestFlight invite as spots open up.</p>
+        <button id="again">Use another email</button>
+      </div>
+      <div class="requires"><svg width="15" height="19" viewBox="0 0 16 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="1" width="12" height="20" rx="3"/><path d="M6 18h4"/></svg>Requires iOS 26 or later</div>
+    </section>
+    <figure aria-label="App screenshots">
+      <div class="art">
+        <div class="orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="phone"><img src="team.jpg" alt="Rain Team with suggestions to cover an Electric weakness"></div>
+      </div>
+      <figcaption>
+        <button aria-label="Previous screenshot">←</button>
+        <span aria-live="polite">Team builder</span>
+        <button aria-label="Next screenshot">→</button>
+      </figcaption>
+    </figure>
+  </main>
+  <footer><span>© 2026 Rezaberi Labs</span><a href="../privacy.html">Privacy policy</a></footer>
+  <dialog aria-labelledby="steps">
+    <h2 id="steps">How it works</h2>
+    <ol>
+      <li>Request an invite with an email you can check on your iPhone.</li>
+      <li>When a spot opens, look for an invitation from TestFlight. Signing up doesn’t guarantee a spot.</li>
+      <li>Install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a>, open your invitation on your iPhone, and accept to install Poke Lab.</li>
+      <li>Use TestFlight to send feedback as you try the app.</li>
+    </ol>
+    <form method="dialog"><button class="primary">Got it</button></form>
+  </dialog>
+</body>
+</html>
