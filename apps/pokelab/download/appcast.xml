@@ -5,19 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Poke Lab</title>
         <sparkle:bundleIdentifier>com.rezaberilabs.pokelab.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.2</title>
-            <pubDate>Sun, 20 Dec 2026 12:03:52 -0500</pubDate>
-            <sparkle:version>300</sparkle:version>
-            <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+            <title>0.2.1</title>
+            <pubDate>Sun, 20 Dec 2026 14:02:33 -0500</pubDate>
+            <sparkle:version>301</sparkle:version>
+            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Poké Lab Mac beta 0.2 (build 300)</p>
-<p>This maintenance release improves how move notes are bundled and updates the defensive matchup grid and stat editor for compatibility. Teams remain stored locally on this Mac.</p>
-<p>After restarting, choose About Poké Lab to confirm that build 300 is installed.</p>
+            <description><![CDATA[<p>Poké Lab for Mac 0.2.1 (301)</p>
+<p>Fixed a pause after clicking New team. The Pokédex now loads the visible Pokémon first, so you can start building your team sooner.</p>
 ]]></description>
-            <enclosure url="https://rezaberi.com/apps/pokelab/download/PokeLab-0.2-300.dmg" length="44463490" type="application/octet-stream" sparkle:edSignature="6rXZ16My0xCL9HKOO+d7Ab3zE+JtTC4NwKeDWYJd6Koe1Pn6NeE3MBh3qryEMBwVTal+Hgr60R3PFtI4lkqBBQ=="></enclosure>
+            <enclosure url="https://rezaberi.com/apps/pokelab/download/PokeLab-0.2.1-301.dmg" length="45338763" type="application/octet-stream" sparkle:edSignature="BwLkFsqCOLx2r7cYABt/k52l32qjxlDQNcsF5WGvKGQcLVqCJs4VuqPF6cJ37bmQypm3ZVNuuWLJ+kewrcOvDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: L1fceOuQMrvwmKQkFMV7SDctjkm+/zpLwCFQIOSpJQTJpjjt9ZvsFvUYDH7y9ivO3DVZu9IhmBTKhXDzzHuGAw==
-length: 1477
+edSignature: Dytg19rAUK9kofDwrOzo+T/a4VvBlQsIeftHGatEszkHAsaH5z+7WcYcx1SJsGdY34A8VXc/dIkqD6yA55wLDA==
+length: 1348
 -->
