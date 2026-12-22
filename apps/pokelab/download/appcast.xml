@@ -5,19 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Poke Lab</title>
         <sparkle:bundleIdentifier>com.rezaberilabs.pokelab.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.3.1</title>
-            <pubDate>Tue, 22 Dec 2026 16:54:16 -0500</pubDate>
-            <sparkle:version>303</sparkle:version>
-            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <title>0.3.2</title>
+            <pubDate>Tue, 22 Dec 2026 17:09:59 -0500</pubDate>
+            <sparkle:version>304</sparkle:version>
+            <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Poké Lab for Mac 0.3.1 (303)</p>
-<p>Poké Lab now checks for new rules when you open the app. If you’ve already turned off Refresh on launch, your choice is preserved.</p>
-<p>When a new regulation goes live, a banner lets you open its team library. Your saved teams stay in their original regulation.</p>
+            <description><![CDATA[<p>Poké Lab for Mac 0.3.2 (304)</p>
+<p>Choose See what changed in a new regulation announcement to compare Pokémon and items with the previous regulation. Your current library stays open and your saved teams are unchanged.</p>
 ]]></description>
-            <enclosure url="https://rezaberi.com/apps/pokelab/download/PokeLab-0.3.1-303.dmg" length="44526008" type="application/octet-stream" sparkle:edSignature="tq6RQVQpqCoF2Hz4L5sNyHeroqR0+D0XhRDHJergzSy7w4cW6qNehBWJ1RRfY9mJPaLey3xwpeZ4DWFa6JkPDA=="></enclosure>
+            <enclosure url="https://rezaberi.com/apps/pokelab/download/PokeLab-0.3.2-304.dmg" length="44299514" type="application/octet-stream" sparkle:edSignature="8hKtJp6QWeJCcgATXKhf5SdHzRMUv4AGDb9u/OHTd5zIk+DJE8LsUKIxqd9ffty8GiiTGplye3A9FeCPuJlHCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jTuSregbuYwBBHcalMXAMG8anhCDmj60ZZxWyrN7LncYKENh1ctiE/u6oe0quiNLEP6oh+6ajHzVNuczHiNdAA==
-length: 1481
+edSignature: X8uWvDo3l1D3Q++wDaxGCQkzsrUqrntt2Z8+6Q5lZZpKNV1B++5OznMKBdVGCAW4BrnR+nNI7wJEF1qDkdGNBw==
+length: 1399
 -->
