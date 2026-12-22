@@ -5,18 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Poke Lab</title>
         <sparkle:bundleIdentifier>com.rezaberilabs.pokelab.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.2.1</title>
-            <pubDate>Sun, 20 Dec 2026 14:02:33 -0500</pubDate>
-            <sparkle:version>301</sparkle:version>
-            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+            <title>0.3.0</title>
+            <pubDate>Tue, 22 Dec 2026 16:47:09 -0500</pubDate>
+            <sparkle:version>302</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Poké Lab for Mac 0.2.1 (301)</p>
-<p>Fixed a pause after clicking New team. The Pokédex now loads the visible Pokémon first, so you can start building your team sooner.</p>
+            <description><![CDATA[<p>Poké Lab for Mac 0.3.0 (302)</p>
+<p>Select a saved team from an ended regulation and choose Copy to Reg M-D in the sidebar. Your original stays intact, and Poké Lab checks the copy against the current rules.</p>
+<p>Older teams remain available for offline calculations. Live matchmaking now requires a current regulation.</p>
+<p>Turn on Refresh on launch in Settings to pick up future regulation changes automatically.</p>
 ]]></description>
-            <enclosure url="https://rezaberi.com/apps/pokelab/download/PokeLab-0.2.1-301.dmg" length="45338763" type="application/octet-stream" sparkle:edSignature="BwLkFsqCOLx2r7cYABt/k52l32qjxlDQNcsF5WGvKGQcLVqCJs4VuqPF6cJ37bmQypm3ZVNuuWLJ+kewrcOvDQ=="></enclosure>
+            <enclosure url="https://rezaberi.com/apps/pokelab/download/PokeLab-0.3.0-302.dmg" length="44344057" type="application/octet-stream" sparkle:edSignature="kgNkwM6edsT9Z+xj+J+dg6SPUFPPk5TJtrnum5GwwuV6043VxUFLj1J/MYoueu7qoB2sGWZe8bi6ehXWXbIKAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Dytg19rAUK9kofDwrOzo+T/a4VvBlQsIeftHGatEszkHAsaH5z+7WcYcx1SJsGdY34A8VXc/dIkqD6yA55wLDA==
-length: 1348
+edSignature: q7P5A2edLjTkYdeF2iF8mz5puUbZXJojoa66++vECXc34+3uZyVRX1NWluvtTGI9MTxe+amWe/4pSOjzIWBOCw==
+length: 1598
 -->
