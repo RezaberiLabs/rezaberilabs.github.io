@@ -5,20 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Poke Lab</title>
         <sparkle:bundleIdentifier>com.rezaberilabs.pokelab.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.3.0</title>
-            <pubDate>Tue, 22 Dec 2026 16:47:09 -0500</pubDate>
-            <sparkle:version>302</sparkle:version>
-            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <title>0.3.1</title>
+            <pubDate>Tue, 22 Dec 2026 16:54:16 -0500</pubDate>
+            <sparkle:version>303</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Poké Lab for Mac 0.3.0 (302)</p>
-<p>Select a saved team from an ended regulation and choose Copy to Reg M-D in the sidebar. Your original stays intact, and Poké Lab checks the copy against the current rules.</p>
-<p>Older teams remain available for offline calculations. Live matchmaking now requires a current regulation.</p>
-<p>Turn on Refresh on launch in Settings to pick up future regulation changes automatically.</p>
+            <description><![CDATA[<p>Poké Lab for Mac 0.3.1 (303)</p>
+<p>Poké Lab now checks for new rules when you open the app. If you’ve already turned off Refresh on launch, your choice is preserved.</p>
+<p>When a new regulation goes live, a banner lets you open its team library. Your saved teams stay in their original regulation.</p>
 ]]></description>
-            <enclosure url="https://rezaberi.com/apps/pokelab/download/PokeLab-0.3.0-302.dmg" length="44344057" type="application/octet-stream" sparkle:edSignature="kgNkwM6edsT9Z+xj+J+dg6SPUFPPk5TJtrnum5GwwuV6043VxUFLj1J/MYoueu7qoB2sGWZe8bi6ehXWXbIKAQ=="></enclosure>
+            <enclosure url="https://rezaberi.com/apps/pokelab/download/PokeLab-0.3.1-303.dmg" length="44526008" type="application/octet-stream" sparkle:edSignature="tq6RQVQpqCoF2Hz4L5sNyHeroqR0+D0XhRDHJergzSy7w4cW6qNehBWJ1RRfY9mJPaLey3xwpeZ4DWFa6JkPDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: q7P5A2edLjTkYdeF2iF8mz5puUbZXJojoa66++vECXc34+3uZyVRX1NWluvtTGI9MTxe+amWe/4pSOjzIWBOCw==
-length: 1598
+edSignature: jTuSregbuYwBBHcalMXAMG8anhCDmj60ZZxWyrN7LncYKENh1ctiE/u6oe0quiNLEP6oh+6ajHzVNuczHiNdAA==
+length: 1481
 -->
