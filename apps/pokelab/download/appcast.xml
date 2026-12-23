@@ -5,19 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Poke Lab</title>
         <sparkle:bundleIdentifier>com.rezaberilabs.pokelab.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.0</title>
-            <pubDate>Tue, 22 Dec 2026 19:04:16 -0500</pubDate>
-            <sparkle:version>305</sparkle:version>
-            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <title>0.5.0</title>
+            <pubDate>Wed, 23 Dec 2026 09:55:07 -0500</pubDate>
+            <sparkle:version>306</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Poké Lab for Mac 0.4.0 (305)</p>
-<p>Look for the green Pokédex display when a new regulation goes live. Choose See what changed to browse Pokémon and items by picture and name, with separate groups for what’s newly legal and what’s no longer allowed.</p>
-<p>Your saved teams and selected regulation stay unchanged.</p>
+            <description><![CDATA[<p>Poké Lab for Mac 0.5.0 (306)</p>
+<p>Preview an upcoming regulation on the green Pokédex display. See which Pokémon and items will change before the new rules take effect.</p>
+<p>When the first tournament teams arrive for your regulation, choose Browse teams to explore them. Previewing changes and browsing teams leave your saved teams and selected format untouched.</p>
 ]]></description>
-            <enclosure url="https://rezaberi.com/apps/pokelab/download/PokeLab-0.4.0-305.dmg" length="44214130" type="application/octet-stream" sparkle:edSignature="k2KGmTt+/OuobOH4rxSkmYudjRsfxoXbVZberLphvJplZQhVLyOzn+iICn50cU47yFL7NUwLSpJfaYvEsk2wAw=="></enclosure>
+            <enclosure url="https://rezaberi.com/apps/pokelab/download/PokeLab-0.5.0-306.dmg" length="44237871" type="application/octet-stream" sparkle:edSignature="IBFjS9WEHR7hd7TViu0GpZ7S1KPwgLn5ZzFvgEmiK/SCYx+NggYOQdVM6G4ANiUwE7UldZp9EWXD/uM61XQMAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: TvBsryUX2PrHaZCcnwD+KelH86cciQKoBHginABzaTeE6bHRPUOX3UO03Vieu67MY0YEXU62JSnTonNyaif/CQ==
-length: 1499
+edSignature: 5zRT2aOugCgaMXPJcmhgZ0V9mc6d8Ah70cySH69OMfKM7I9Yfm6Agk65Z9QRXVevymFbt2QuBKm4pxKKH0CuAQ==
+length: 1547
 -->
